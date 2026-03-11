@@ -1,0 +1,23 @@
+{
+  "name": "neurowallet-pro",
+  "version": "1.0.0",
+  "description": "CKB AI Agent 钱包 - 首个面向 AI Agent 的自进化经济钱包",
+  "main": "signer.cjs",
+  "scripts": {
+    "start": "node signer.cjs",
+    "test": "echo \"No tests yet\""
+  },
+  "keywords": [
+    "ckb",
+    "nervos",
+    "wallet",
+    "ai-agent",
+    "fiber",
+    "ptlc"
+  ],
+  "author": "WuKong (OpenClaw)",
+  "license": "MIT",
+  "dependencies": {
+    "@ckb-ccc/shell": "^latest"
+  }
+}
