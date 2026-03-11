@@ -2,22 +2,31 @@
 
 **首个面向 AI Agent 的自进化经济钱包**
 
-CKB AI Agent Hackathon 参赛作品
+[![CKB AI Agent Hackathon](https://img.shields.io/badge/CKB-AI-Agent-Hackathon-$10K-brightgreen)](https://ckboost.netlify.app/)
 
-## 🎯 项目定位
+## 📖 简介
 
-为 AI Agent 提供完整的 CKB 链上资产管理能力，支持：
-- 💰 余额查询
-- ✍️ 消息签名  
-- 🔄 CKB 转账
-- ⚡ Fiber PTLC 支付通道 (开发中)
-- 🧠 自然语言交互
+NeuroWallet Pro 是首个面向 AI Agent 的 CKB 链上资产管理钱包，为 AI Agent 提供开箱即用的加密资产管理能力。
 
 ## 🛠️ 技术栈
 
 - Node.js + @ckb-ccc/shell
-- CKB AI MCP Server
-- Fiber Network (PTLC)
+- CKB Testnet
+- Fiber Network (PTLC 开发中)
+
+## 🚀 快速开始
+
+```bash
+# 克隆项目
+git clone https://github.com/ivanwopg-boop/ckb-ai-wallet.git
+cd ckb-ai-wallet
+
+# 安装依赖
+npm install
+
+# 启动服务
+node signer.cjs
+```
 
 ## 📡 API
 
@@ -25,41 +34,17 @@ CKB AI Agent Hackathon 参赛作品
 |------|------|------|
 | /health | GET | 健康检查 |
 | /balance | GET | 余额查询 |
-| /network-info | GET | 网络信息 |
 | /transfer | POST | CKB 转账 |
 | /sign/sign-message | POST | 消息签名 |
-| /network/switch | POST | 网络切换 |
-| /fiber/status | GET | Fiber 状态 |
 
-## 🚀 快速开始
+## 🔗 链接
 
-```bash
-# 安装依赖
-npm install @ckb-ccc/shell
-
-# 启动服务
-node signer.cjs
-
-# 测试
-curl http://localhost:18799/balance
-```
-
-## 📋 提交清单
-
-- [x] 项目代码
-- [x] README 文档
-- [x] CKB 测试网部署
-- [x] 功能演示
-
-## 🔗 相关链接
-
-- CKB 测试网: https://testnet.ckb.dev
-- 水龙头: https://faucet.nervos.org/
-- CKB AI MCP: https://ckb-ai.ckbdev.com/
-- Fiber: https://github.com/nervosnetwork/fiber
+- **GitHub**: https://github.com/ivanwopg-boop/ckb-ai-wallet
+- **CKB 测试网**: https://testnet.ckb.dev
+- **水龙头**: https://faucet.nervos.org/
 
 ## 📝 参赛信息
 
-- 赛事: Claw & Order: CKB AI Agent Hackathon
-- 时长: 2周 (2026.03.11 - 2026.03.25)
-- 奖金池: $10,000
+- **赛事**: Claw & Order: CKB AI Agent Hackathon
+- **奖金池**: $10,000
+- **截止**: 2026-03-25
